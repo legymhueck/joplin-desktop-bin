@@ -2,7 +2,7 @@
 
 pkgname=joplin-desktop-bin
 _upstream_pkgname=Joplin
-pkgver=3.7.18
+pkgver=3.7.27
 pkgrel=1
 pkgdesc='Joplin desktop repackaged from the official upstream Debian release'
 arch=('x86_64')
@@ -30,7 +30,7 @@ source_x86_64=(
   "LICENSE::https://raw.githubusercontent.com/laurent22/joplin/v${pkgver}/LICENSE"
 )
 noextract=("${_upstream_pkgname}-${pkgver}.deb")
-sha256sums_x86_64=('f4ca6a58731fe8a4a645cdfd22b2e54abd6ffd877e4ec9aa8b7c65f6b71b521f'
+sha256sums_x86_64=('10738ea27c45ab2fb5d5ddb9ce7bfbc548f95b735dfa85476f6c3a4bd6419a8b'
                    'f6b29267fe2c4251ed95cf9c846b47774a970c5960be9eb8a409f21ffd98425e')
 
 package() {
